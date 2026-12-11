@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.0"
+  version: "0.5.1"
 
 package:
   name: ibm_db_sa
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/i/ibm_db_sa/ibm_db_sa-${{ version }}.tar.gz
-  sha256: 5fce91685c6f0febeca4e4d8fdd799c0e91894ce36f6855a0cf310a1baa43994
+  sha256: cafa30ba94480f35f3c88a7adfb402ac25f2c092b8bd9f416dc402c72a1ff7a5
 
 build:
   number: 0
